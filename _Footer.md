@@ -1,1 +1,1 @@
-우리는 중학교 1학년 자율동아리입니다. 저희 앱이 궁금하시다면 [www.studia.blue](https://studia.blue)를 방문해 보세요.
+_우리는 중학교 1학년 자율동아리입니다. 저희 앱이 궁금하시다면 [www.studia.blue](https://studia.blue)를 방문해 보세요._
